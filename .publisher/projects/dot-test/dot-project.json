@@ -15,7 +15,7 @@
   },
   "bedrock": {
     "host": "play.doteuu.com",
-    "port": 19132
+    "port": 19133
   },
   "channel": {
     "id": "stable",
