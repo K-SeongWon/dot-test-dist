@@ -1,0 +1,44 @@
+{
+  "format": "dot.server-manifest",
+  "schemaVersion": 1,
+  "id": "dot-test.proxy",
+  "name": "도트 테스트 · 프록시",
+  "version": "1",
+  "generator": {
+    "name": "Dot Publisher",
+    "version": "0.1.0"
+  },
+  "minecraft": {
+    "edition": "java",
+    "version": "26.3"
+  },
+  "software": {
+    "name": "velocity",
+    "version": "3.4.0"
+  },
+  "files": [
+    {
+      "path": "plugins/voicechat-velocity-2.6.26.jar",
+      "size": 106297,
+      "hashes": {
+        "sha512": "2cea2bbee82d287a895ab925ed9f68c53b7c2c4f980612e5ddaafa88a582572f15039f65bb075425732af64af7e977991829fa6fac3f5f30485b5d6eee8afdeb",
+        "sha1": "ed73c2f1c006f78ce1616dd7cd6c01e0f4f1b9e1"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/Ue35nhwF/voicechat-velocity-2.6.26.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "9eGKb6K1",
+        "versionId": "Ue35nhwF"
+      },
+      "meta": {
+        "name": "Simple Voice Chat",
+        "version": "velocity-2.6.26",
+        "url": "https://modrinth.com/mod/simple-voice-chat"
+      }
+    }
+  ]
+}

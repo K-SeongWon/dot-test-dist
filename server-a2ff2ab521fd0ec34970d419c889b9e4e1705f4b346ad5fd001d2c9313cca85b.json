@@ -1,0 +1,67 @@
+{
+  "format": "dot.server-manifest",
+  "schemaVersion": 1,
+  "id": "dot-test.wild",
+  "name": "도트 테스트 · 야생",
+  "version": "1",
+  "generator": {
+    "name": "Dot Publisher",
+    "version": "0.1.0"
+  },
+  "minecraft": {
+    "edition": "java",
+    "version": "26.3"
+  },
+  "software": {
+    "name": "paper",
+    "version": "26.3"
+  },
+  "files": [
+    {
+      "path": "plugins/veinminer-paper-2.14.0.jar",
+      "size": 960259,
+      "hashes": {
+        "sha512": "e5fedd236cf50821929e495c0dad6e36e85567496f26866aaa48da4576a0c63a48506aa87d26d430982bb16186171a6845d4404ed2d82c2e835aa8b3e37ca027",
+        "sha1": "ca43e22846772d98edd027fcd225575749614f6d"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/UQv4T001/veinminer-paper-2.14.0.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "OhduvhIc",
+        "versionId": "UQv4T001"
+      },
+      "meta": {
+        "name": "VeinMiner",
+        "version": "2.14.0",
+        "url": "https://modrinth.com/mod/veinminer"
+      }
+    },
+    {
+      "path": "plugins/voicechat-bukkit-2.6.25.jar",
+      "size": 939410,
+      "hashes": {
+        "sha512": "2d756e38825428e5bcb00b4dd87773bff6d07ffb4c54d33b9f34de46bf517cc1951ffa0ef3732611753f9b1f9e17add3bec1cec5c113a4e903a0fbd10be2fcd6",
+        "sha1": "7e1113545d931e5a188a21d0ef806371f13813ea"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/5OqsnSs7/voicechat-bukkit-2.6.25.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "9eGKb6K1",
+        "versionId": "5OqsnSs7"
+      },
+      "meta": {
+        "name": "Simple Voice Chat",
+        "version": "bukkit-2.6.25",
+        "url": "https://modrinth.com/mod/simple-voice-chat"
+      }
+    }
+  ]
+}

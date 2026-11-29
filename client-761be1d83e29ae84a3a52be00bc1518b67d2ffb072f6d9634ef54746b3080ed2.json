@@ -1,0 +1,93 @@
+{
+  "format": "dot.client-manifest",
+  "schemaVersion": 1,
+  "id": "dot-test",
+  "name": "도트 테스트",
+  "version": "1",
+  "generator": {
+    "name": "Dot Publisher",
+    "version": "0.1.0"
+  },
+  "minecraft": {
+    "edition": "java",
+    "version": "26.3"
+  },
+  "loader": {
+    "type": "fabric",
+    "version": "0.20.1"
+  },
+  "managedDirectories": [
+    "mods"
+  ],
+  "files": [
+    {
+      "path": "mods/fabric-api-0.166.2+26.3.jar",
+      "size": 1797523,
+      "hashes": {
+        "sha512": "fb686a9fa923248328107a12498229d6951e316257f18b7d0e4cbd6885ba447ed50a44076a8a5ba47cfe2043b329db3587ab000aeab1face26b2587a5d4ba6b5",
+        "sha1": "65636253571429971f25f5619692e6c1a6362028"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Zns5SSRA/fabric-api-0.166.2%2B26.3.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "P7dR8mSH",
+        "versionId": "Zns5SSRA"
+      },
+      "meta": {
+        "name": "Fabric API",
+        "version": "0.166.2+26.3",
+        "url": "https://modrinth.com/mod/fabric-api"
+      }
+    },
+    {
+      "path": "mods/sodium-fabric-0.9.3+mc26.3.jar",
+      "size": 1914989,
+      "hashes": {
+        "sha512": "fa087631e4677b571336974452ba2d21360c4f844325c1fe1695ee3907c3679212aea9081405c6793d55930b88661d62b615342453719a27cf11184946603dc4",
+        "sha1": "818009279d57d8c8c4fa814e685e7c9122f7677f"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/tFcTKXDx/sodium-fabric-0.9.3%2Bmc26.3.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "AANobbMI",
+        "versionId": "tFcTKXDx"
+      },
+      "meta": {
+        "name": "Sodium",
+        "version": "mc26.3-0.9.3-fabric",
+        "url": "https://modrinth.com/mod/sodium"
+      }
+    },
+    {
+      "path": "mods/voicechat-fabric-2.6.27+26.3.jar",
+      "size": 5611159,
+      "hashes": {
+        "sha512": "f2de66761c0f249bb0f9a4b348f98b97ab4e89d3ed3fd37638420364b7431b757933aa08c0cc3e7ba3dd85a602d6c2de313c2309fc587e93cabf31fc5f6df27e",
+        "sha1": "23442735927fe3839650196c0656eb82b0322d87"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/x9jLR94Q/voicechat-fabric-2.6.27%2B26.3.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "9eGKb6K1",
+        "versionId": "x9jLR94Q"
+      },
+      "meta": {
+        "name": "Simple Voice Chat",
+        "version": "fabric-2.6.27+26.3",
+        "url": "https://modrinth.com/mod/simple-voice-chat"
+      }
+    }
+  ]
+}

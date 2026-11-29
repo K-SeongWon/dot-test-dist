@@ -1,0 +1,92 @@
+{
+  "format": "dot.distribution",
+  "schemaVersion": 1,
+  "id": "dot-test",
+  "name": "도트 테스트",
+  "servers": [
+    {
+      "id": "dot-test",
+      "name": "도트 테스트",
+      "edition": "java",
+      "address": {
+        "host": "play.doteuu.com",
+        "port": 19132
+      },
+      "bedrock": {
+        "address": {
+          "host": "play.doteuu.com",
+          "port": 19132
+        }
+      },
+      "channels": [
+        {
+          "id": "stable",
+          "name": "안정",
+          "manifest": {
+            "url": "client-761be1d83e29ae84a3a52be00bc1518b67d2ffb072f6d9634ef54746b3080ed2.json",
+            "size": 2654,
+            "hashes": {
+              "sha256": "761be1d83e29ae84a3a52be00bc1518b67d2ffb072f6d9634ef54746b3080ed2"
+            }
+          },
+          "targets": [
+            {
+              "id": "proxy",
+              "name": "프록시",
+              "role": "proxy",
+              "serverManifest": {
+                "url": "server-f34f434822245c38ab0a76cf0d5f8288d922beb0f615f2173e7cfcfcf6fc7ac3.json",
+                "size": 1136,
+                "hashes": {
+                  "sha256": "f34f434822245c38ab0a76cf0d5f8288d922beb0f615f2173e7cfcfcf6fc7ac3"
+                }
+              }
+            },
+            {
+              "id": "lobby",
+              "name": "로비",
+              "role": "backend",
+              "serverManifest": {
+                "url": "server-867357257ab95a3402ea45d010ec5f553a12c22e14a251d693c16b8f1341d2f0.json",
+                "size": 1855,
+                "hashes": {
+                  "sha256": "867357257ab95a3402ea45d010ec5f553a12c22e14a251d693c16b8f1341d2f0"
+                }
+              }
+            },
+            {
+              "id": "life",
+              "name": "생활",
+              "role": "backend",
+              "serverManifest": {
+                "url": "server-d74c67068271e51fefa74886ea05f583fd1aeff1fb2ee5c4dd5ba5740381f4bb.json",
+                "size": 1854,
+                "hashes": {
+                  "sha256": "d74c67068271e51fefa74886ea05f583fd1aeff1fb2ee5c4dd5ba5740381f4bb"
+                }
+              }
+            },
+            {
+              "id": "wild",
+              "name": "야생",
+              "role": "backend",
+              "serverManifest": {
+                "url": "server-a2ff2ab521fd0ec34970d419c889b9e4e1705f4b346ad5fd001d2c9313cca85b.json",
+                "size": 1854,
+                "hashes": {
+                  "sha256": "a2ff2ab521fd0ec34970d419c889b9e4e1705f4b346ad5fd001d2c9313cca85b"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "defaultChannel": "stable"
+    }
+  ],
+  "updatedAt": "2026-11-29T09:23:29Z",
+  "generator": {
+    "name": "Dot Publisher",
+    "version": "0.1.0"
+  }
+}

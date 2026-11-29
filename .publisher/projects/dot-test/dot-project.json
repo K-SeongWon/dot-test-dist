@@ -1,0 +1,314 @@
+{
+  "format": "dot.publisher-project",
+  "schemaVersion": 1,
+  "id": "dot-test",
+  "name": "도트 테스트",
+  "version": "1",
+  "minecraft": "26.3",
+  "loader": {
+    "type": "fabric",
+    "version": "0.20.1"
+  },
+  "address": {
+    "host": "play.doteuu.com",
+    "port": 19132
+  },
+  "bedrock": {
+    "host": "play.doteuu.com",
+    "port": 19132
+  },
+  "channel": {
+    "id": "stable",
+    "name": "안정"
+  },
+  "targets": [
+    {
+      "id": "proxy",
+      "name": "프록시",
+      "role": "proxy",
+      "software": {
+        "name": "velocity",
+        "version": "3.4.0"
+      }
+    },
+    {
+      "id": "lobby",
+      "name": "로비",
+      "role": "backend",
+      "software": {
+        "name": "paper",
+        "version": "26.3"
+      }
+    },
+    {
+      "id": "life",
+      "name": "생활",
+      "role": "backend",
+      "software": {
+        "name": "paper",
+        "version": "26.3"
+      }
+    },
+    {
+      "id": "wild",
+      "name": "야생",
+      "role": "backend",
+      "software": {
+        "name": "paper",
+        "version": "26.3"
+      }
+    }
+  ],
+  "groups": [],
+  "items": [
+    {
+      "id": "modrinth:P7dR8mSH",
+      "name": "Fabric API",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "P7dR8mSH",
+        "slug": "fabric-api",
+        "projectType": "mod",
+        "license": "Apache-2.0"
+      },
+      "placements": [
+        {
+          "target": "client",
+          "path": "mods/fabric-api-0.166.2+26.3.jar",
+          "file": {
+            "versionId": "Zns5SSRA",
+            "versionNumber": "0.166.2+26.3",
+            "loaders": [
+              "fabric"
+            ],
+            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Zns5SSRA/fabric-api-0.166.2%2B26.3.jar",
+            "filename": "fabric-api-0.166.2+26.3.jar",
+            "size": 1797523,
+            "sha512": "fb686a9fa923248328107a12498229d6951e316257f18b7d0e4cbd6885ba447ed50a44076a8a5ba47cfe2043b329db3587ab000aeab1face26b2587a5d4ba6b5",
+            "sha1": "65636253571429971f25f5619692e6c1a6362028"
+          }
+        }
+      ]
+    },
+    {
+      "id": "modrinth:AANobbMI",
+      "name": "Sodium",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "AANobbMI",
+        "slug": "sodium",
+        "projectType": "mod",
+        "license": "LicenseRef-Polyform-Shield-1.0.0"
+      },
+      "placements": [
+        {
+          "target": "client",
+          "path": "mods/sodium-fabric-0.9.3+mc26.3.jar",
+          "file": {
+            "versionId": "tFcTKXDx",
+            "versionNumber": "mc26.3-0.9.3-fabric",
+            "loaders": [
+              "fabric"
+            ],
+            "url": "https://cdn.modrinth.com/data/AANobbMI/versions/tFcTKXDx/sodium-fabric-0.9.3%2Bmc26.3.jar",
+            "filename": "sodium-fabric-0.9.3+mc26.3.jar",
+            "size": 1914989,
+            "sha512": "fa087631e4677b571336974452ba2d21360c4f844325c1fe1695ee3907c3679212aea9081405c6793d55930b88661d62b615342453719a27cf11184946603dc4",
+            "sha1": "818009279d57d8c8c4fa814e685e7c9122f7677f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "modrinth:OhduvhIc",
+      "name": "VeinMiner",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "OhduvhIc",
+        "slug": "veinminer",
+        "projectType": "mod",
+        "license": "AGPL-3.0-only"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/veinminer-paper-2.14.0.jar",
+          "file": {
+            "versionId": "UQv4T001",
+            "versionNumber": "2.14.0",
+            "loaders": [
+              "folia",
+              "paper",
+              "purpur"
+            ],
+            "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/UQv4T001/veinminer-paper-2.14.0.jar",
+            "filename": "veinminer-paper-2.14.0.jar",
+            "size": 960259,
+            "sha512": "e5fedd236cf50821929e495c0dad6e36e85567496f26866aaa48da4576a0c63a48506aa87d26d430982bb16186171a6845d4404ed2d82c2e835aa8b3e37ca027",
+            "sha1": "ca43e22846772d98edd027fcd225575749614f6d"
+          }
+        },
+        {
+          "target": "life",
+          "path": "plugins/veinminer-paper-2.14.0.jar",
+          "file": {
+            "versionId": "UQv4T001",
+            "versionNumber": "2.14.0",
+            "loaders": [
+              "folia",
+              "paper",
+              "purpur"
+            ],
+            "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/UQv4T001/veinminer-paper-2.14.0.jar",
+            "filename": "veinminer-paper-2.14.0.jar",
+            "size": 960259,
+            "sha512": "e5fedd236cf50821929e495c0dad6e36e85567496f26866aaa48da4576a0c63a48506aa87d26d430982bb16186171a6845d4404ed2d82c2e835aa8b3e37ca027",
+            "sha1": "ca43e22846772d98edd027fcd225575749614f6d"
+          }
+        },
+        {
+          "target": "wild",
+          "path": "plugins/veinminer-paper-2.14.0.jar",
+          "file": {
+            "versionId": "UQv4T001",
+            "versionNumber": "2.14.0",
+            "loaders": [
+              "folia",
+              "paper",
+              "purpur"
+            ],
+            "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/UQv4T001/veinminer-paper-2.14.0.jar",
+            "filename": "veinminer-paper-2.14.0.jar",
+            "size": 960259,
+            "sha512": "e5fedd236cf50821929e495c0dad6e36e85567496f26866aaa48da4576a0c63a48506aa87d26d430982bb16186171a6845d4404ed2d82c2e835aa8b3e37ca027",
+            "sha1": "ca43e22846772d98edd027fcd225575749614f6d"
+          }
+        }
+      ],
+      "notes": [
+        "플러그인을 모든 백엔드 서버에 넣었어요. 필요 없는 서버에서는 빼세요."
+      ]
+    },
+    {
+      "id": "modrinth:9eGKb6K1",
+      "name": "Simple Voice Chat",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "9eGKb6K1",
+        "slug": "simple-voice-chat",
+        "projectType": "mod",
+        "license": "LicenseRef-All-Rights-Reserved"
+      },
+      "placements": [
+        {
+          "target": "client",
+          "path": "mods/voicechat-fabric-2.6.27+26.3.jar",
+          "file": {
+            "versionId": "x9jLR94Q",
+            "versionNumber": "fabric-2.6.27+26.3",
+            "loaders": [
+              "fabric"
+            ],
+            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/x9jLR94Q/voicechat-fabric-2.6.27%2B26.3.jar",
+            "filename": "voicechat-fabric-2.6.27+26.3.jar",
+            "size": 5611159,
+            "sha512": "f2de66761c0f249bb0f9a4b348f98b97ab4e89d3ed3fd37638420364b7431b757933aa08c0cc3e7ba3dd85a602d6c2de313c2309fc587e93cabf31fc5f6df27e",
+            "sha1": "23442735927fe3839650196c0656eb82b0322d87"
+          }
+        },
+        {
+          "target": "proxy",
+          "path": "plugins/voicechat-velocity-2.6.26.jar",
+          "file": {
+            "versionId": "Ue35nhwF",
+            "versionNumber": "velocity-2.6.26",
+            "loaders": [
+              "velocity"
+            ],
+            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/Ue35nhwF/voicechat-velocity-2.6.26.jar",
+            "filename": "voicechat-velocity-2.6.26.jar",
+            "size": 106297,
+            "sha512": "2cea2bbee82d287a895ab925ed9f68c53b7c2c4f980612e5ddaafa88a582572f15039f65bb075425732af64af7e977991829fa6fac3f5f30485b5d6eee8afdeb",
+            "sha1": "ed73c2f1c006f78ce1616dd7cd6c01e0f4f1b9e1"
+          }
+        },
+        {
+          "target": "lobby",
+          "path": "plugins/voicechat-bukkit-2.6.25.jar",
+          "file": {
+            "versionId": "5OqsnSs7",
+            "versionNumber": "bukkit-2.6.25",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "purpur",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/5OqsnSs7/voicechat-bukkit-2.6.25.jar",
+            "filename": "voicechat-bukkit-2.6.25.jar",
+            "size": 939410,
+            "sha512": "2d756e38825428e5bcb00b4dd87773bff6d07ffb4c54d33b9f34de46bf517cc1951ffa0ef3732611753f9b1f9e17add3bec1cec5c113a4e903a0fbd10be2fcd6",
+            "sha1": "7e1113545d931e5a188a21d0ef806371f13813ea"
+          }
+        },
+        {
+          "target": "life",
+          "path": "plugins/voicechat-bukkit-2.6.25.jar",
+          "file": {
+            "versionId": "5OqsnSs7",
+            "versionNumber": "bukkit-2.6.25",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "purpur",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/5OqsnSs7/voicechat-bukkit-2.6.25.jar",
+            "filename": "voicechat-bukkit-2.6.25.jar",
+            "size": 939410,
+            "sha512": "2d756e38825428e5bcb00b4dd87773bff6d07ffb4c54d33b9f34de46bf517cc1951ffa0ef3732611753f9b1f9e17add3bec1cec5c113a4e903a0fbd10be2fcd6",
+            "sha1": "7e1113545d931e5a188a21d0ef806371f13813ea"
+          }
+        },
+        {
+          "target": "wild",
+          "path": "plugins/voicechat-bukkit-2.6.25.jar",
+          "file": {
+            "versionId": "5OqsnSs7",
+            "versionNumber": "bukkit-2.6.25",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "purpur",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/5OqsnSs7/voicechat-bukkit-2.6.25.jar",
+            "filename": "voicechat-bukkit-2.6.25.jar",
+            "size": 939410,
+            "sha512": "2d756e38825428e5bcb00b4dd87773bff6d07ffb4c54d33b9f34de46bf517cc1951ffa0ef3732611753f9b1f9e17add3bec1cec5c113a4e903a0fbd10be2fcd6",
+            "sha1": "7e1113545d931e5a188a21d0ef806371f13813ea"
+          }
+        }
+      ],
+      "notes": [
+        "플러그인을 모든 백엔드 서버에 넣었어요. 필요 없는 서버에서는 빼세요.",
+        "fabric-2.6.27+26.3: 정식(release) 버전이 없어 beta 버전을 골랐어요.",
+        "velocity-2.6.26: 정식(release) 버전이 없어 alpha 버전을 골랐어요."
+      ]
+    }
+  ],
+  "clientManaged": [
+    "mods"
+  ],
+  "storage": {
+    "kind": "github",
+    "owner": "K-SeongWon",
+    "repo": "dot-test-dist",
+    "branch": "main",
+    "release": "dot-files"
+  },
+  "publishDir": "publish"
+}
